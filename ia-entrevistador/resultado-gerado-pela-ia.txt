@@ -1,0 +1,59 @@
+IA: Olá! Vou fazer perguntas sobre a vaga que você está estruturando. Para começar:  
+qual é o título da vaga e qual o propósito principal desse cargo?
+---------------------------------------------
+EU: desenvolvedor front end junior
+---------------------------------------------
+IA: Ótimo, entendido! Agora vamos para a próxima etapa:  
+qual a senioridade esperada para essa vaga e por que esse nível foi definido?
+---------------------------------------------
+EU: junior
+---------------------------------------------
+IA: Perfeito, então a vaga é para nível junior. Vamos avançar:  
+quais tecnologias, frameworks e práticas você considera essenciais para esse desenvolvedor front end atuar bem?
+---------------------------------------------
+EU: html e css
+---------------------------------------------
+IA: Perfeito, então os requisitos técnicos essenciais são HTML e CSS.  
+Agora vamos para o último ponto: quais comportamentos ou atitudes você considera mais valorizados nesse cargo de desenvolvedor front end júnior?
+---------------------------------------------
+EU: comunicação
+---------------------------------------------
+IA: Excelente, então os soft skills mais valorizados são voltados para comunicação.  
+
+Cobrimos os quatro pontos da entrevista (título, senioridade, stack e soft skills).  
+Você confirma que deseja que eu gere agora o resumo analítico da vaga com base nas suas respostas?
+---------------------------------------------
+EU: sim
+---------------------------------------------
+IA: Aqui está o resumo analítico da vaga com base nas suas respostas:
+
+Resumo da Vaga: Desenvolvedor Front-End Júnior
+🎯 Título e Propósito
+Cargo: Desenvolvedor Front-End Júnior
+
+Objetivo Principal: Apoiar na construção e manutenção de interfaces web, garantindo que o layout e a experiência do usuário sejam fiéis ao design e funcionais em diferentes dispositivos.
+
+🧩 Senioridade
+Nível: Júnior
+
+Justificativa: O foco é em profissionais em início de carreira, com oportunidade de aprendizado e desenvolvimento prático em projetos reais, sob supervisão de colegas mais experientes.
+
+⚙️ Stack Tecnológico
+Essenciais:
+
+HTML – estruturação de páginas
+
+CSS – estilização e responsividade
+
+Notas: A stack é enxuta, ideal para quem está começando, permitindo evolução gradual para frameworks e bibliotecas mais avançadas no futuro.
+
+🤝 Soft Skills
+Comunicação: Habilidade de se expressar claramente, colaborar com a equipe e pedir ajuda quando necessário.
+
+Impacto: Essencial para integração em times ágeis e para acelerar o aprendizado, já que a troca de conhecimento é constante.
+
+📊 Análise
+A vaga é desenhada para formação e crescimento de novos talentos. O escopo técnico é básico, mas abre espaço para evolução. O diferencial está nas soft skills, especialmente comunicação, que garantem adaptação e colaboração em equipe. É uma posição estratégica para quem busca iniciar carreira em front-end, com foco em aprender boas práticas e ganhar experiência em projetos reais.
+
+Quer que eu sugira próximos passos para estruturar o anúncio da vaga (ex.: responsabilidades, benefícios, forma de candidatura)?
+---------------------------------------------
